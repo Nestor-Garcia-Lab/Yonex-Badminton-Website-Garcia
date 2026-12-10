@@ -1,7 +1,7 @@
 # Yonex Badminton Equipment Guide
 
 - **Name:** Garcia Nestor Jr.
-- **Section:** G
+- **Section:** IDA 3
 - **Theme:** Yonex-inspired badminton equipment guide
 
 ## Page list
